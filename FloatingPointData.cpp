@@ -20,6 +20,9 @@ int main(void) {
 		cout << "Enter size of array: ";
 		cin >> size;
 	}
+	if (size > 100) {
+		cout << "Sorry - outside range" << endl;
+	}
 
 	xArray = new double[size];
 
@@ -32,7 +35,7 @@ int main(void) {
 	double* maxPtr = maximum(xArray, size);
 	double* minPtr = minimum(xArray, size);
 	cout << "Maximum value is element #" << (maxPtr - xArray) << ": " << *maxPtr << endl;
-	cout << "Minimum value is eleemt #" << (minPtr - xArray) << ": " << *minPtr << endl;
+	cout << "Minimum value is element #" << (minPtr - xArray) << ": " << *minPtr << endl;
 	return 0;
 }
 
