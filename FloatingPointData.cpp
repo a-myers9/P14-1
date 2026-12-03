@@ -36,5 +36,21 @@ int main(void) {
 	return 0;
 }
 
+// Function declaration
+// Function returns the ave value of an array of floating point data. In the function, use a pointer variable, 
+// not an integer index, to traverse array elements.
+double average(double* a, int size) {
+	if (size <= 0) {
+		return 0;
+	}
+
+	double* p = a;
+	double sum = 0.0;
+	for (int i = 0; i < size; i++) {
+		sum += *p;
+		p++;
+	}
+	return sum / size;
+}
 
 
