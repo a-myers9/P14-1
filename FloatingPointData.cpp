@@ -54,3 +54,35 @@ double average(double* a, int size) {
 }
 
 
+
+// Function returns a pointer to the max value of an array of floating point data.
+double* maximum(double* a, int size) {
+	if (size <= 0) {
+		return NULL;
+	}
+
+	double* max = a;
+	double* p = a;
+	for (int i = 1; i < size; i++) {
+		p++;
+		if (*p > *max)
+			max = p;
+	}
+	return max;
+}
+
+// Function returns a pointer to the minimum value of an array of floating point data.
+double* minimum(double* a, int size) {
+	if (size <= 0)
+		return NULL;
+
+	double* min = a;
+
+	for (double* p = a + 1; p < a + size; p++)
+		if (*p < *min)
+			min = p;
+
+	return min;
+}
+
+
